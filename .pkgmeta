@@ -1,13 +1,11 @@
-package-as: LiteAssist
-
 externals:
-    modules/LiteAssistBroker/libs/LibStub:
-        url: svn://svn.wowace.com/wow/libstub/mainline/tags/1.0
-    modules/LiteAssistBroker/libs/CallbackHandler-1.0:
-        url: svn://svn.wowace.com/wow/callbackhandler/mainline/trunk/CallbackHandler-1.0
-
-move-folders:
-    LiteAssist/modules/LiteAssistBroker: LiteAssistBroker
+    libs/LibStub:
+        url: https://repos.curseforge.com/wow/libstub/trunk
+    libs/CallbackHandler-1.0:
+        url: https://repos.curseforge.com/wow/callbackhandler/trunk/CallbackHandler-1.0
+        type: svn
+    libs/LibDataBroker-1.1:
+        url: https://github.com/tekkub/libdatabroker-1-1.git
 
 enable-nolib-creation: no
 
